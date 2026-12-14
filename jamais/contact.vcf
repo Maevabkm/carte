@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;;;;
+FN:JAMAIS
+ORG:JAMAIS
+X-ABShowAs:COMPANY
+TEL;TYPE=WORK:+33695675043
+EMAIL;TYPE=WORK:bonjour@jamais.fr
+NOTE:Agence de marque. Haute-Savoie et Suisse romande.
+END:VCARD
